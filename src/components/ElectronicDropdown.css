@@ -1,0 +1,50 @@
+.electronics-dropdown {
+  position: relative;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.dropdown-button {
+  padding: 10px 15px;
+  color: white;
+}
+
+.dropdown-content {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  display: flex;
+  background-color: white;
+  border: 1px solid #ccc;
+  z-index: 100;
+  min-width: 600px;
+  padding: 20px;
+}
+
+.dropdown-item {
+  margin-right: 40px;
+  position: relative;
+}
+
+.category-name {
+  font-weight: bold;
+  padding: 5px 0;
+}
+
+.sub-dropdown {
+  position: absolute;
+  top: 0;
+  left: 150px;
+  background-color: #fff;
+  border-left: 1px solid #ccc;
+  padding-left: 10px;
+}
+
+.sub-dropdown-item {
+  padding: 5px 0;
+  white-space: nowrap;
+}
+
+.dropdown-content > .dropdown-item:hover {
+  color: #2874f0; /* Flipkart blue */
+}

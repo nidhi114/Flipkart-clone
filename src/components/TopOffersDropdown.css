@@ -1,0 +1,40 @@
+.fk-topoffers {
+  position: relative;
+  display: inline-block;
+}
+
+/* Navbar text */
+.fk-nav-item {
+  padding: 12px 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Show dropdown on hover */
+.fk-topoffers:hover .fk-topoffers-menu {
+  display: block;
+}
+
+/* Dropdown box */
+.fk-topoffers-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 220px;
+  background: #fff;
+  border: 1px solid #ddd;
+  z-index: 999;
+}
+
+/* Items */
+.fk-topoffers-item {
+  padding: 10px 14px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.fk-topoffers-item:hover {
+  background: #f1f3f6;
+  color: #2874f0;
+}

@@ -1,0 +1,70 @@
+.fashion-dropdown {
+  position: relative;
+  display: inline-block;
+  font-family: Arial, sans-serif;
+}
+
+.dropdown-button {
+  cursor: pointer;
+  font-weight: 600;
+  padding: 10px 15px;
+  background: #2874f0;
+  color: white;
+  border-radius: 2px;
+}
+
+.dropdown-content {
+  position: absolute;
+  top: 35px;
+  left: 0;
+  display: flex;
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 20px;
+  min-width: 700px;
+  z-index: 1000;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.dropdown-item {
+  margin-right: 30px;
+  position: relative;
+}
+
+.category-name {
+  font-weight: 500;
+  padding-bottom: 6px;
+}
+
+.sub-dropdown {
+  position: absolute;
+  top: 0;
+  left: 150px;
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 10px;
+  min-width: 150px;
+  box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.sub-dropdown-item {
+  padding: 4px 8px;
+  cursor: pointer;
+  position: relative;
+}
+
+.sub-sub-dropdown {
+  position: absolute;
+  top: 0;
+  left: 150px;
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 5px;
+  min-width: 140px;
+  box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.sub-sub-item {
+  padding: 3px 6px;
+  cursor: pointer;
+}

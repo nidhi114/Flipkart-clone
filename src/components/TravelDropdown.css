@@ -1,0 +1,33 @@
+.travel-dropdown {
+  display: flex;
+  gap: 30px;
+  padding: 20px;
+  width: 600px; /* adjust as needed */
+  background-color: white;
+  color: black;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  position: absolute;
+  top: 70px; /* adjust based on navbar height */
+  left: 0;
+  z-index: 100;
+}
+
+.dropdown-section h4 {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.dropdown-section {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.dropdown-item {
+  padding: 5px 0;
+  cursor: pointer;
+}
+
+.dropdown-item:hover {
+  color: #2874f0;
+}

@@ -1,0 +1,63 @@
+.grocery-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.grocery-btn {
+  padding: 10px 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* POPUP container */
+.grocery-wrapper:hover .grocery-popup {
+  display: flex;
+}
+
+.grocery-popup {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #fff;
+  border: 1px solid #ddd;
+  min-width: 600px;
+  z-index: 999;
+}
+
+/* Left side */
+.left-menu {
+  width: 260px;
+  border-right: 1px solid #eee;
+}
+
+.left-item {
+  padding: 12px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.left-item:hover {
+  background: #f1f3f6;
+  color: #2874f0;
+}
+
+/* Right side */
+.right-menu {
+  padding: 16px;
+  width: 320px;
+}
+
+.right-menu h4 {
+  margin-bottom: 10px;
+  color: #2874f0;
+}
+
+.right-item {
+  padding: 6px 0;
+  cursor: pointer;
+}
+
+.right-item:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,30 @@
+.navbar {
+  display: flex;
+  background-color: #fff;
+  padding: 10px 20px;
+}
+
+.nav-item {
+  position: relative;
+  margin-right: 20px;
+  cursor: pointer;
+}
+
+.nav-item img {
+  width: 40px;
+  height: 40px;
+}
+
+.nav-item span {
+  display: block;
+  text-align: center;
+  font-size: 12px;
+}
+
+/* Dropdown inside Navbar */
+.nav-item .fashion-dropdown {
+  position: absolute;
+  top: 50px; /* below navbar */
+  left: 0;
+  z-index: 100;
+}

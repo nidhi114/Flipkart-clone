@@ -1,0 +1,18 @@
+.product-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px;
+}
+
+.product-card {
+  width: 150px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 10px;
+  text-align: center;
+}
+
+.product-card img { width: 100%; height: auto; }
+.product-card h4 { font-size: 14px; margin: 5px 0; }
+.product-card p { font-size: 13px; color: #111; }
